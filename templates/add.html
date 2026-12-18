@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Добавить книгу</title></head>
+<body>
+    <h1>Добавить книгу</h1>
+    <form method="post">
+        <label>Название: <input type="text" name="title" required></label><br>
+        <label>Автор: <input type="text" name="author"></label><br>
+        <label>Год: <input type="number" name="year"></label><br>
+        <button type="submit">Сохранить</button>
+    </form>
+    <p><a href="{{ url_for('index') }}">← Назад</a></p>
+</body>
+</html>

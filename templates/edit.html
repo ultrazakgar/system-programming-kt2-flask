@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Редактировать</title></head>
+<body>
+    <h1>Редактировать: {{ book.title }}</h1>
+    <form method="post">
+        <label>Название: <input type="text" name="title" value="{{ book.title }}" required></label><br>
+        <label>Автор: <input type="text" name="author" value="{{ book.author }}"></label><br>
+        <label>Год: <input type="number" name="year" value="{{ book.year }}"></label><br>
+        <button type="submit">Сохранить</button>
+    </form>
+    <p><a href="{{ url_for('book_detail', book_id=book.id) }}">← Назад</a></p>
+</body>
+</html>
